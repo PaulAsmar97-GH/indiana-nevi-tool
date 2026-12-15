@@ -9,6 +9,7 @@
   ArcGIS Online when a session starts. To add, change or remove a station, use the Coming Soon Tracker
   (repository `coming-soon-tracker`) or its `tools/indiana_stations.R` and Copilot skills. Not this repository.
 - Full documentation: `IN_NEVI_Technical_Handover.pdf` in the project's handover folder.
+- How and why it was built: `DEVELOPMENT_CONTEXT.md`. Read it before a larger change.
 
 ## Files
 - `app.R` is the whole app (about 11,000 lines). Find these by name:

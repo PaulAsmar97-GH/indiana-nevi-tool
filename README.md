@@ -27,6 +27,7 @@ a dated folder under `C:\CTCR Mapping Tool`. From now on, a change is a commit a
 | `credentials.example.R` | Template for `credentials.R`, with the dashboard logins and settings |
 | `.Renviron.example` | Template for `.Renviron`, with the ArcGIS Online sign-in |
 | `.github/copilot-instructions.md` | Rules GitHub Copilot follows here; skill `/deploy-scenario-tool` in `.github/skills/` |
+| `DEVELOPMENT_CONTEXT.md` | How and why the app was built: timeline, design decisions, points that took time |
 
 ## Two files that are not in git
 
