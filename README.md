@@ -18,7 +18,7 @@ a dated folder under `C:\CTCR Mapping Tool`. From now on, a change is a commit a
 | Path | What it is |
 |---|---|
 | `app.R` | The whole app: UI, server, data loading, gap analysis, exports |
-| `www/` | Logos, the map-export script and three JavaScript libraries (`www/shields/` is unused) |
+| `www/` | Logos, the map-export script and three JavaScript libraries (`www/shields/` holds spare road-shield icons) |
 | `Indiana_State_Boundary_2020/` | State outline shapefile |
 | `cache/indiana_distance_cache.rds` | Distance cache. Optional, and expires at start-up |
 | `credentials.example.R` | Template for `credentials.R`, with the dashboard logins and settings |
