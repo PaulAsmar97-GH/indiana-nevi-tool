@@ -23,6 +23,7 @@ a dated folder under `C:\CTCR Mapping Tool`. From now on, a change is a commit a
 | `cache/indiana_distance_cache.rds` | Distance cache. Optional, and expires at start-up |
 | `credentials.example.R` | Template for `credentials.R`, with the dashboard logins and settings |
 | `.Renviron.example` | Template for `.Renviron`, with the ArcGIS Online sign-in |
+| `.github/copilot-instructions.md` | Rules GitHub Copilot follows here; skill `/deploy-scenario-tool` in `.github/skills/` |
 
 ## Two files that are not in git
 
@@ -63,6 +64,12 @@ git commit -m "Describe the change"
 git tag -a deployed-YYYY-MM-DD -m "Deployed to shinyapps.io"
 git push --follow-tags
 ```
+
+## Changing station data
+
+Stations and awards are not in this repository: they are rows in ArcGIS Online. Change them in the Coming Soon
+Tracker, or with `tools/indiana_stations.R` and the Copilot skills in the `coming-soon-tracker` repository
+(guide 9.17).
 
 ## Station categories
 
