@@ -1,0 +1,21 @@
+# Secrets: never commit. Copy them in from the HNTB password manager (handover guide 6.5 and 9.1).
+credentials.R
+.Renviron
+*.Renviron
+!.Renviron.example
+
+# Local deploy record, R session files and editor folders
+rsconnect/
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Backups, logs and scratch files
+*.bak
+*.bak_*
+logs/
+*.log
+~$*
+.DS_Store
+Thumbs.db

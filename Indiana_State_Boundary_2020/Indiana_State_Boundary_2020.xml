@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?><metadata>
+    <idinfo>
+        <citation>
+            <citeinfo>
+                <pubdate>20221128</pubdate>
+                <title>Indiana Boundary USCB 2020</title>
+            </citeinfo>
+        </citation>
+        <descript>
+            <abstract>From the U.S. Census Tiger/Line 2019 Technical Documentation (https://www2.census.gov/geo/pdfs/maps-data/data/tiger/tgrshp2019/TGRSHP2019_TechDoc.pdf page 3-62): States and equivalent entities are the primary governmental divisions of the United States. In addition to&#13;
+the fifty states, the Census Bureau treats the District of Columbia, Puerto Rico, and the Island areas&#13;
+(American Samoa, the Commonwealth of the Northern Mariana Islands, Guam, and the U.S. Virgin&#13;
+Islands) as statistical equivalents of states for the purpose of data presentation. Census regions and&#13;
+divisions consist of groupings of states and equivalent entities. Region and division codes are included in&#13;
+the state shapefiles and users can merge state records to form those areas.</abstract>
+            <purpose>Boundary of the State of Indiana in 2020 provided by the U.S. Census Bureau. Data originally provided in polygon shapefile format in November 2022 from the Census TIGER/Line site.</purpose>
+        </descript>
+        <spdom>
+            <bounding>
+                <westbc>-88.097892</westbc>
+                <eastbc>-84.784535</eastbc>
+                <northbc>41.761368</northbc>
+                <southbc>37.771672</southbc>
+            </bounding>
+        </spdom>
+        <keywords>
+            <theme>
+                <themekt>ISO 19115 Topic Categories</themekt>
+                <themekey>boundaries</themekey>
+                <themekey>planningCadastre</themekey>
+                <themekey>society</themekey>
+            </theme>
+            <theme>
+                <themekt>None</themekt>
+                <themekey>Boundaries</themekey>
+                <themekey>State Boundary</themekey>
+                <themekey>Indiana State Boundary</themekey>
+                <themekey>State</themekey>
+            </theme>
+        </keywords>
+        <accconst>Other Constraints</accconst>
+        <useconst>LIMITATION OF WARRANTIES AND LIABILITY - This product is provided &amp;quot;AS IS&amp;quot;, without any other warranties or conditions, expressed or implied, including, but not limited to, warranties for product quality, or suitability to a particular purpose or use. The risk or liability resulting from the use of this product is assumed by the user. The Indiana Geographic Information Office shares no liability with product users indirect, incidental, special, or consequential damages whatsoever, including, but not limited to, loss of revenue or profit, lost or damaged data or other commercial or economic loss. The Indiana Geographic Information Office is not responsible for claims by a third party. </useconst>
+        <ptcontac>
+            <cntinfo>
+                <cntorgp>
+                    <cntorg>US Census Bureau</cntorg>
+                </cntorgp>
+            </cntinfo>
+        </ptcontac>
+        <datacred>United States Census Bureau</datacred>
+    </idinfo>
+    <metainfo>
+        <metd>20221206</metd>
+        <metc>
+            <cntinfo>
+                <cntorgp>
+                    <cntorg>United States Census Bureau</cntorg>
+                </cntorgp>
+            </cntinfo>
+        </metc>
+        <metstdn>FGDC Content Standard for Digital Geospatial Metadata</metstdn>
+        <metstdv>FGDC-STD-001-1998</metstdv>
+        <mettc>local time</mettc>
+    </metainfo>
+</metadata>

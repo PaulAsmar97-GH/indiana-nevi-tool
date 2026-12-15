@@ -1,0 +1,15 @@
+# .Renviron for the Indiana NEVI Scenario Analysis tool  (TEMPLATE - copy to <app folder>/.Renviron)
+# R reads this file when it starts in the app folder. shinyapps.io reads it too, because
+# deploy_scenario_tool.R uploads it with the app. It must NEVER be committed to git.
+#
+# The client ID and secret belong to the ArcGIS Online "developer credentials" item that has
+# access to the three Indiana items (handover guide 4.5). Get the secret from the item owner
+# through an approved channel, or reset it in ArcGIS Online and update every place it is used
+# (handover guide 9.11).
+ARC_SOURCE_ENABLED=true
+ARC_CLIENT_ID=<client id of the ArcGIS developer credential>
+ARC_CLIENT_SECRET=<client secret - never paste it into chat, email or code>
+# Optional (the app has these defaults):
+# ARC_PORTAL=https://hntbcorp.maps.arcgis.com
+# ARC_STATIONS_URL=https://services.arcgis.com/rD2ylXRs80UroD90/arcgis/rest/services/Indiana_NEVI_Stations/FeatureServer/0
+# ARC_AWARDS_URL=https://services.arcgis.com/rD2ylXRs80UroD90/arcgis/rest/services/Indiana_R1_Awards/FeatureServer/0
